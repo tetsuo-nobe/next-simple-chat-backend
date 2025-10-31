@@ -1,0 +1,10 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "test1030"
+resolve_s3 = true
+s3_prefix = "test1030"
+region = "us-east-1"
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "MODELID=\"us.anthropic.claude-3-haiku-20240307-v1:0\""
+image_repositories = []
